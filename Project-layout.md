@@ -1,4 +1,4 @@
-### CI_project/
+CI_project/
 - algorithms/
 	- __init__.py
 	- genetic_algorithm.py
@@ -6,5 +6,5 @@
 
 - docs/
 	- examples/
-	- nitialpop.md
+		- initialpop.md
 - main.py
