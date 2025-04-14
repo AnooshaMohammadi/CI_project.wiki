@@ -1,6 +1,6 @@
 CI_project/
 - algorithms/
-	- `__init__`.py
+	- __init__.py
 	- genetic_algorithm.py
 	- pso_algorithm.py
 
