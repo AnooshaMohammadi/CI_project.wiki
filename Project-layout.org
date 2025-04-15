@@ -6,5 +6,5 @@ CI_project/
 
 - docs/
 	- examples/
-		- nitialpop.md
+		- initial_pop.md
 - main.py
