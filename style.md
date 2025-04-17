@@ -1,2 +1,2 @@
 * Using Docstrings
-* Error handling in the main.py file
+* Error handling is done in the main.py file
